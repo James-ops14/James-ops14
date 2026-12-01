@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="126" viewBox="0 0 760 126">
-<rect x="0.5" y="0.5" width="759" height="125" rx="19" fill="#101b2b" stroke="#33465f"/>
- <rect x="24" y="25" width="4" height="76" rx="2" fill="#71ddc3"/>
- <text x="43" y="42" fill="#71ddc3" font-family="monospace" font-size="15" font-weight="700">CURRENTLY BUILDING</text>
- <text x="43" y="75" fill="#eef4ff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">JM Technologies</text>
- <text x="43" y="103" fill="#b5c5da" font-family="system-ui, sans-serif" font-size="18" font-weight="400">Software studio and portfolio</text>
- <path d="M380 30v67" stroke="#33465f"/>
- <text x="407" y="75" fill="#eef4ff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">HAPA</text>
- <text x="407" y="103" fill="#b5c5da" font-family="system-ui, sans-serif" font-size="18" font-weight="400">Rental platform planning</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="105" viewBox="0 0 760 105">
+<rect x="0.5" y="0.5" width="759" height="104" rx="19" fill="#101b2b" stroke="#33465f"/>
+ <rect x="24" y="25" width="4" height="60" rx="2" fill="#71ddc3"/>
+ <text x="43" y="32" fill="#71ddc3" font-family="monospace" font-size="12" font-weight="700">CURRENTLY BUILDING</text>
+ <text x="43" y="62" fill="#eef4ff" font-family="system-ui, sans-serif" font-size="18" font-weight="700">JM Technologies</text>
+ <text x="43" y="85" fill="#b5c5da" font-family="system-ui, sans-serif" font-size="15" font-weight="400">Software studio and portfolio</text>
+ <path d="M380 30v55" stroke="#33465f"/>
+ <text x="407" y="62" fill="#eef4ff" font-family="system-ui, sans-serif" font-size="18" font-weight="700">HAPA</text>
+ <text x="407" y="85" fill="#b5c5da" font-family="system-ui, sans-serif" font-size="15" font-weight="400">Rental platform planning</text>
 </svg>

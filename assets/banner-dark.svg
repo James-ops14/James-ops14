@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="240" viewBox="0 0 760 240">
+<rect x="0.5" y="0.5" width="759" height="239" rx="19" fill="#101b2b" stroke="#33465f"/>
+ <rect x="456" y="28" width="276" height="184" rx="14" fill="#17263b" stroke="#33465f"/>
+ <path d="M 488 65 H 560 Q 592 65 625 121 H 675" fill="none" stroke="#71ddc3" stroke-width="3" stroke-linecap="round"/><circle cx="488" cy="65" r="5" fill="#71ddc3"/><path d="M 488 121 H 544 Q 576 121 617 121 H 675" fill="none" stroke="#abb7ff" stroke-width="3" stroke-linecap="round"/><circle cx="488" cy="121" r="5" fill="#abb7ff"/><path d="M 488 177 H 528 Q 560 177 609 121 H 675" fill="none" stroke="#ffc48e" stroke-width="3" stroke-linecap="round"/><circle cx="488" cy="177" r="5" fill="#ffc48e"/><circle cx="678" cy="121" r="18" fill="#17263b" stroke="#eef4ff" stroke-width="2"/><circle cx="678" cy="121" r="6" fill="#eef4ff"/>
+ <text x="38" y="63" fill="#71ddc3" font-family="monospace" font-size="16" font-weight="700">NAIROBI, KENYA</text>
+ <text x="38" y="124" fill="#eef4ff" font-family="system-ui, sans-serif" font-size="51" font-weight="750">James Kinyua</text>
+ <text x="40" y="167" fill="#b5c5da" font-family="system-ui, sans-serif" font-size="27" font-weight="500">Full-stack developer</text>
+ <text x="40" y="201" fill="#b5c5da" font-family="system-ui, sans-serif" font-size="20" font-weight="400">Co-founder, JM Technologies</text>
+</svg>
